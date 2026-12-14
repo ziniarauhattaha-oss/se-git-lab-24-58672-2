@@ -1,0 +1,16 @@
+### T-01: Manage Owner Information
+Allows pet owners to view, add, and update their personal information.
+**Serial:** T-01
+
+**User Story**
+
+- As a pet owner,
+- I want to manage owner information,
+- So that I can maintain my personal information accurately.
+
+**Acceptance Criteria**
+
+1. The system allows the user to view owner information.
+2. The system allows the user to add owner information.
+3. The system allows the user to update owner information.
+4. The system validates required information before saving.
