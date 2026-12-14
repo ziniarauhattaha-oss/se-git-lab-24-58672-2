@@ -1,0 +1,14 @@
+**Serial:** T-02
+
+**User Story**
+
+- As a pet owner,
+- I want to manage my pet information,
+- So that I can keep my pet's details organized and up to date.
+
+**Acceptance Criteria**
+
+1. The system allows the user to view pet information.
+2. The system allows the user to add new pet information.
+3. The system allows the user to update pet information.
+4. The system validates required pet details before saving.
